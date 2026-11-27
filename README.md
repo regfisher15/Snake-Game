@@ -37,13 +37,13 @@ A classic Snake game built with Python and Tkinter. The player controls a snake,
 2. Navigate to the project directory:
 
    ```bash
-   cd snake-game
+   cd Snake-Game
    ```
 
 3. Run the game:
 
    ```bash
-   python snake_game.py
+   python main.py
    ```
 
 ## Controls
